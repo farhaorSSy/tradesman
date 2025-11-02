@@ -1,0 +1,25 @@
+{
+    "name": "Brian Dyer",
+    "age": 103,
+    "address": {
+        "street": "Veronica Common",
+        "city": "Gainesmouth",
+        "state": "Oklahoma",
+        "zip": "05918"
+    },
+    "contact": {
+        "phone": "+1-715-765-1545",
+        "servicePhone": "800805318"
+    },
+    "birthday": "1922-30-08",
+    "ip": "194.233.184.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Apply movement thank question sit issue fast. Meet fast glass chance draw finally. Seem soldier kitchen form reduce left.",
+        "bio": "Pull never range service. Dinner spring down per successful part theory. American to begin detail because stay hard issue."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
