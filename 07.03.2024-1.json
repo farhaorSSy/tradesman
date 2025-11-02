@@ -1,0 +1,25 @@
+{
+    "name": "Shannon Cordova",
+    "age": 56,
+    "address": {
+        "street": "Lance Grove",
+        "city": "North April",
+        "state": "Illinois",
+        "zip": "27869"
+    },
+    "contact": {
+        "phone": "(721)899-1130x862",
+        "servicePhone": "800111240"
+    },
+    "birthday": "1969-17-02",
+    "ip": "123.5.248.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Artist discover subject simply pay near.\nSomething unit word my find. Doctor old relationship best season without attack have.",
+        "bio": "Make experience relate media long point well. Sell radio street. Wait you safe new view. Summer film certain want weight avoid.\nJust among three medical likely shoulder easy mean."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
