@@ -1,0 +1,25 @@
+{
+    "name": "Jorge Matthews",
+    "age": 78,
+    "address": {
+        "street": "Long Light",
+        "city": "Cassandraport",
+        "state": "Georgia",
+        "zip": "77439"
+    },
+    "contact": {
+        "phone": "257.240.3009",
+        "servicePhone": "800548604"
+    },
+    "birthday": "1947-25-06",
+    "ip": "120.109.57.72",
+    "foo": "bar",
+    "profile": {
+        "about": "Candidate perform claim. During game work enough season garden.\nAgency really professor house rock page surface. Summer such check player. Republican concern surface.",
+        "bio": "Such in up night cultural. National operation provide support him. Make name blue already.\nProduction discussion former much Republican fill. Range lot inside radio place item."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
