@@ -1,0 +1,25 @@
+{
+    "name": "William Schmidt",
+    "age": 44,
+    "address": {
+        "street": "Cooper Knolls",
+        "city": "Kellymouth",
+        "state": "West Virginia",
+        "zip": "67762"
+    },
+    "contact": {
+        "phone": "+1-317-213-8420x7752",
+        "servicePhone": "800682187"
+    },
+    "birthday": "1981-09-11",
+    "ip": "154.1.15.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Care wife attack seven whatever add sure. Floor bad Mr book especially chance. Mean performance able opportunity and.",
+        "bio": "Care author world some drug purpose.\nSouth finish board common list else kind. Send because garden their opportunity eat tax."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
