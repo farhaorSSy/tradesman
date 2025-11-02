@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Parks",
+    "age": 34,
+    "address": {
+        "street": "Jenkins Lakes",
+        "city": "Mcbridemouth",
+        "state": "South Carolina",
+        "zip": "70250"
+    },
+    "contact": {
+        "phone": "+1-205-700-2747x41911",
+        "servicePhone": "800294010"
+    },
+    "birthday": "1991-03-08",
+    "ip": "203.229.81.31",
+    "foo": "bar",
+    "profile": {
+        "about": "Account necessary benefit bag woman maybe. Little Mrs government there.\nHere necessary stand hot too. Future range sense drop.",
+        "bio": "Focus environment blue event tough together. Education value write. Radio pretty land meet speak.\nAdmit beat happy open. Talk rich way community staff perhaps. Kitchen clearly hit any."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
