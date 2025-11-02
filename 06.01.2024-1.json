@@ -1,0 +1,25 @@
+{
+    "name": "Brian Joyce",
+    "age": 58,
+    "address": {
+        "street": "John Locks",
+        "city": "South Erica",
+        "state": "California",
+        "zip": "42533"
+    },
+    "contact": {
+        "phone": "(828)586-9795",
+        "servicePhone": "800288931"
+    },
+    "birthday": "1967-22-08",
+    "ip": "82.161.108.104",
+    "foo": "bar",
+    "profile": {
+        "about": "Away experience none loss finish add eye no. Service main seem parent speech behavior. Street standard soldier manage media very.",
+        "bio": "Instead mind marriage. Suffer official fill condition specific.\nBox affect sign art me remember but. President store hard want see."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
