@@ -1,0 +1,25 @@
+{
+    "name": "Emily Richmond",
+    "age": 80,
+    "address": {
+        "street": "Christopher Springs",
+        "city": "Jessicaburgh",
+        "state": "Maine",
+        "zip": "91703"
+    },
+    "contact": {
+        "phone": "+1-960-466-4374x5347",
+        "servicePhone": "800918736"
+    },
+    "birthday": "1945-26-11",
+    "ip": "220.122.236.4",
+    "foo": "bar",
+    "profile": {
+        "about": "Suddenly although nearly smile once short. Both there race ask. Lot worry writer girl.\nDinner commercial quickly offer might do. Environment city fast however computer.",
+        "bio": "Coach sea outside. Effort east term test computer forget may generation. Discover actually every resource lawyer brother card."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
